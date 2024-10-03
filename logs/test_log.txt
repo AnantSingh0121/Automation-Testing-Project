@@ -1,0 +1,46 @@
+2025-11-29 16:22:55,831 - INFO - STARTING TEST: test_guest_can_go_to_login_page
+2025-11-29 16:23:03,049 - INFO - Screenshot saved to C:\Users\Anant Singh\Documents\anant\screenshots\test_guest_can_go_to_login_page.png
+2025-11-29 16:23:03,050 - INFO - PASSED TEST: test_main.py::TestLoginFromMainPage::test_guest_can_go_to_login_page
+2025-11-29 16:23:03,050 - INFO - FINISHED TEST: test_guest_can_go_to_login_page
+2025-11-29 16:23:05,323 - INFO - STARTING TEST: test_guest_should_see_login_link
+2025-11-29 16:23:11,405 - INFO - Screenshot saved to C:\Users\Anant Singh\Documents\anant\screenshots\test_guest_should_see_login_link.png
+2025-11-29 16:23:11,406 - INFO - PASSED TEST: test_main.py::TestLoginFromMainPage::test_guest_should_see_login_link
+2025-11-29 16:23:11,407 - INFO - FINISHED TEST: test_guest_should_see_login_link
+2025-11-29 16:23:13,791 - INFO - STARTING TEST: test_guest_cant_see_product_in_basket_opened_from_main_page
+2025-11-29 16:23:29,766 - INFO - Screenshot saved to C:\Users\Anant Singh\Documents\anant\screenshots\test_guest_cant_see_product_in_basket_opened_from_main_page.png
+2025-11-29 16:23:29,767 - INFO - PASSED TEST: test_main.py::test_guest_cant_see_product_in_basket_opened_from_main_page
+2025-11-29 16:23:29,767 - INFO - FINISHED TEST: test_guest_cant_see_product_in_basket_opened_from_main_page
+2025-11-29 16:23:32,049 - INFO - STARTING TEST: test_guest_can_add_product_to_basket
+2025-11-29 16:23:39,274 - INFO - Screenshot saved to C:\Users\Anant Singh\Documents\anant\screenshots\test_guest_can_add_product_to_basket.png
+2025-11-29 16:23:39,275 - INFO - PASSED TEST: test_prod.py::test_guest_can_add_product_to_basket
+2025-11-29 16:23:39,275 - INFO - FINISHED TEST: test_guest_can_add_product_to_basket
+2025-11-29 16:23:41,573 - INFO - STARTING TEST: test_guest_cant_see_success_message_after_adding_product_to_basket
+2025-11-29 16:24:05,029 - INFO - Screenshot saved to C:\Users\Anant Singh\Documents\anant\screenshots\test_guest_cant_see_success_message_after_adding_product_to_basket.png
+2025-11-29 16:24:05,031 - INFO - FINISHED TEST: test_guest_cant_see_success_message_after_adding_product_to_basket
+2025-11-29 16:24:07,295 - INFO - STARTING TEST: test_guest_cant_see_success_message
+2025-11-29 16:24:23,018 - INFO - Screenshot saved to C:\Users\Anant Singh\Documents\anant\screenshots\test_guest_cant_see_success_message.png
+2025-11-29 16:24:23,021 - INFO - PASSED TEST: test_prod.py::test_guest_cant_see_success_message
+2025-11-29 16:24:23,023 - INFO - FINISHED TEST: test_guest_cant_see_success_message
+2025-11-29 16:24:26,952 - INFO - STARTING TEST: test_message_disappeared_after_adding_product_to_basket
+2025-11-29 16:24:42,608 - INFO - Screenshot saved to C:\Users\Anant Singh\Documents\anant\screenshots\test_message_disappeared_after_adding_product_to_basket.png
+2025-11-29 16:24:42,612 - INFO - FINISHED TEST: test_message_disappeared_after_adding_product_to_basket
+2025-11-29 16:24:45,124 - INFO - STARTING TEST: test_guest_should_see_login_link_on_product_page
+2025-11-29 16:24:52,242 - INFO - Screenshot saved to C:\Users\Anant Singh\Documents\anant\screenshots\test_guest_should_see_login_link_on_product_page.png
+2025-11-29 16:24:52,244 - INFO - PASSED TEST: test_prod.py::test_guest_should_see_login_link_on_product_page
+2025-11-29 16:24:52,245 - INFO - FINISHED TEST: test_guest_should_see_login_link_on_product_page
+2025-11-29 16:24:54,764 - INFO - STARTING TEST: test_guest_can_go_to_login_page_from_product_page
+2025-11-29 16:25:02,235 - INFO - Screenshot saved to C:\Users\Anant Singh\Documents\anant\screenshots\test_guest_can_go_to_login_page_from_product_page.png
+2025-11-29 16:25:02,236 - INFO - PASSED TEST: test_prod.py::test_guest_can_go_to_login_page_from_product_page
+2025-11-29 16:25:02,236 - INFO - FINISHED TEST: test_guest_can_go_to_login_page_from_product_page
+2025-11-29 16:25:04,670 - INFO - STARTING TEST: test_guest_cant_see_product_in_basket_opened_from_product_page
+2025-11-29 16:25:21,778 - INFO - Screenshot saved to C:\Users\Anant Singh\Documents\anant\screenshots\test_guest_cant_see_product_in_basket_opened_from_product_page.png
+2025-11-29 16:25:21,780 - INFO - PASSED TEST: test_prod.py::test_guest_cant_see_product_in_basket_opened_from_product_page
+2025-11-29 16:25:21,780 - INFO - FINISHED TEST: test_guest_cant_see_product_in_basket_opened_from_product_page
+2025-11-29 16:25:24,242 - INFO - STARTING TEST: test_user_cant_see_success_message
+2025-11-29 16:25:46,394 - INFO - Screenshot saved to C:\Users\Anant Singh\Documents\anant\screenshots\test_user_cant_see_success_message.png
+2025-11-29 16:25:46,401 - INFO - PASSED TEST: test_prod.py::TestUserAddToBasketFromProductPage::test_user_cant_see_success_message
+2025-11-29 16:25:46,403 - INFO - FINISHED TEST: test_user_cant_see_success_message
+2025-11-29 16:25:49,107 - INFO - STARTING TEST: test_user_can_add_product_to_basket
+2025-11-29 16:26:02,838 - INFO - Screenshot saved to C:\Users\Anant Singh\Documents\anant\screenshots\test_user_can_add_product_to_basket.png
+2025-11-29 16:26:02,839 - INFO - PASSED TEST: test_prod.py::TestUserAddToBasketFromProductPage::test_user_can_add_product_to_basket
+2025-11-29 16:26:02,840 - INFO - FINISHED TEST: test_user_can_add_product_to_basket
